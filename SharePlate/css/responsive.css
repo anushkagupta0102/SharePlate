@@ -1,0 +1,232 @@
+@media(max-width:900px) {
+    .nav-links {
+        gap: 15px
+    }
+
+    .hero-grid {
+        gap: 25px
+    }
+
+    .hero-visual {
+        min-height: 370px
+    }
+
+    .hero-photo {
+        height: 370px
+    }
+
+    .steps-grid,
+    .food-grid,
+    .testimonial-grid,
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr
+    }
+
+    .footer-grid>div:last-child {
+        grid-column: 2
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .toolbar {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:680px) {
+    .container {
+        width: min(100% - 30px, 560px)
+    }
+
+    .site-header {
+        height: 68px
+    }
+
+    .menu-toggle {
+        display: block
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        left: 15px;
+        right: 15px;
+        top: 68px;
+        background: white;
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 15px;
+        box-shadow: var(--shadow);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0
+    }
+
+    .nav-links.open {
+        display: flex
+    }
+
+    .nav-links a {
+        padding: 11px 5px;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .nav-links a:last-child {
+        border: 0
+    }
+
+    .nav-actions .btn {
+        display: none
+    }
+
+    .hero {
+        padding: 43px 0
+    }
+
+    .hero-grid,
+    .impact,
+    .about-grid,
+    .dash-columns {
+        grid-template-columns: 1fr
+    }
+
+    .hero-visual {
+        min-height: 300px;
+        margin: 12px 8px 0
+    }
+
+    .hero-photo {
+        height: 300px;
+        border-radius: 22px 22px 55px 22px
+    }
+
+    .float-top {
+        left: -8px;
+        top: 12px
+    }
+
+    .float-bottom {
+        right: -8px;
+        bottom: 12px
+    }
+
+    .floating-card {
+        padding: 10px 12px
+    }
+
+    .floating-card strong {
+        font-size: .95rem
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 24px
+    }
+
+    .stat:nth-child(2) {
+        border: 0
+    }
+
+    .section {
+        padding: 58px 0
+    }
+
+    .steps-grid,
+    .food-grid,
+    .testimonial-grid,
+    .values-grid {
+        grid-template-columns: 1fr
+    }
+
+    .impact {
+        padding: 25px
+    }
+
+    .impact img {
+        height: 240px
+    }
+
+    .cta-strip {
+        padding: 28px;
+        display: block
+    }
+
+    .cta-strip .btn {
+        margin-top: 20px
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px
+    }
+
+    .footer-grid>div:first-child {
+        grid-column: span 2
+    }
+
+    .footer-grid>div:last-child {
+        grid-column: auto
+    }
+
+    .footer-bottom {
+        display: block
+    }
+
+    .footer-bottom span {
+        display: block;
+        margin-top: 7px
+    }
+
+    .toolbar,
+    .form-grid {
+        grid-template-columns: 1fr
+    }
+
+    .span-2 {
+        grid-column: auto
+    }
+
+    .form-card {
+        padding: 22px
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .dash-stat {
+        padding: 16px
+    }
+
+    .dash-stat strong {
+        font-size: 1.6rem
+    }
+
+    .page-hero {
+        padding: 40px 0 28px
+    }
+
+    .modal-actions {
+        flex-direction: column
+    }
+}
+
+@media(max-width:390px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr
+    }
+
+    .hero-actions .btn {
+        width: 100%
+    }
+
+    .brand {
+        font-size: 1.2rem
+    }
+}

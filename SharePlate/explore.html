@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SharePlate connects surplus food with people and communities.">
+    <title>Explore Food | SharePlate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap"><a class="brand" href="index.html"><span
+                    class="brand-mark">↗</span>SharePlate</a>
+            <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a
+                    href="explore.html">Explore Food</a><a href="donate.html">Donate Food</a><a href="about.html">About
+                    Us</a><a href="dashboard.html">Dashboard</a></nav>
+            <div class="nav-actions"><a class="btn btn-primary btn-sm" href="donate.html">＋ Donate food</a><button
+                    class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">Find food near you</span>
+                <h1>Explore available food.</h1>
+                <p>Browse surplus food shared by local kitchens, cafés and community members. Reserve what you can
+                    collect.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="toolbar">
+                    <div class="field"><label for="searchInput">Search food</label><input id="searchInput" type="search"
+                            placeholder="Try vegetable rice or café..."></div>
+                    <div class="field"><label for="categoryFilter">Category</label><select id="categoryFilter">
+                            <option value="">All categories</option>
+                            <option>Prepared Meals</option>
+                            <option>Bakery</option>
+                            <option>Fruits & Vegetables</option>
+                            <option>Packaged Food</option>
+                            <option>Other</option>
+                        </select></div>
+                    <div class="field"><label for="locationFilter">Location</label><input id="locationFilter"
+                            placeholder="Search location"></div>
+                    <div class="field"><label for="availabilityFilter">Availability</label><select
+                            id="availabilityFilter">
+                            <option value="available">Available only</option>
+                            <option value="all">All listings</option>
+                            <option value="claimed">Fully reserved</option>
+                        </select></div>
+                    <div class="field"><label for="sortFilter">Sort by</label><select id="sortFilter">
+                            <option value="recent">Recently added</option>
+                            <option value="deadline">Nearest deadline</option>
+                        </select></div>
+                </div>
+                <p id="resultCount" class="muted mb-24"></p>
+                <div class="food-grid" id="foodGrid"></div>
+                <p class="form-note mt-24">Demo listings are provided for project demonstration. Please verify food
+                    safety, ingredients and collection details with the donor before collecting.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">↗</span>SharePlate</a>
+                    <p style="max-width:280px;margin-top:16px">Good food deserves a second chance. Together, we can make
+                        surplus food a shared resource.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <div class="footer-links"><a href="explore.html">Available food</a><a href="donate.html">Donate
+                            surplus</a><a href="dashboard.html">Community dashboard</a></div>
+                </div>
+                <div>
+                    <h4>SharePlate</h4>
+                    <div class="footer-links"><a href="about.html">Our mission</a><a href="about.html#how">How it
+                            works</a><a href="about.html#impact">Our impact</a></div>
+                </div>
+                <div>
+                    <h4>Get in touch</h4>
+                    <div class="footer-links"><a
+                            href="mailto:hello@shareplate.demo">hello@shareplate.demo</a><span>Community-first ·
+                            Bengaluru</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 SharePlate. Demo project for learning and community
+                    impact.</span><span>Made to share more, waste less 🌱</span></div>
+        </div>
+    </footer>
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/food.js"></script>
+    <script src="js/reservation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+/* Reservation interactions are managed in food.js so quantity checks and storage updates stay together. */

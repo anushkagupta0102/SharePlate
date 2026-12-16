@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SharePlate connects surplus food with people and communities.">
+    <title>Donate Food | SharePlate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap"><a class="brand" href="index.html"><span
+                    class="brand-mark">↗</span>SharePlate</a>
+            <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a
+                    href="explore.html">Explore Food</a><a href="donate.html">Donate Food</a><a href="about.html">About
+                    Us</a><a href="dashboard.html">Dashboard</a></nav>
+            <div class="nav-actions"><a class="btn btn-primary btn-sm" href="donate.html">＋ Donate food</a><button
+                    class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">Share what you can</span>
+                <h1>Turn surplus into something good.</h1>
+                <p>List safe, surplus food so nearby people and community groups can discover and collect it.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <form class="form-card" id="donationForm">
+                    <div id="formNotice" class="notice" role="status"></div>
+                    <div class="section-head" style="margin-bottom:28px">
+                        <h2 style="font-size:1.8rem">Food donation details</h2>
+                        <p>Fields marked * are required. Your listing is stored locally in this demo.</p>
+                    </div>
+                    <div class="form-grid">
+                        <div class="field"><label for="donor">Donor / organization name *</label><input id="donor"
+                                name="donor" required maxlength="90" placeholder="e.g. Green Bowl Café"></div>
+                        <div class="field"><label for="contact">Contact information *</label><input id="contact"
+                                name="contact" required maxlength="100" placeholder="Phone number or email"></div>
+                        <div class="field"><label for="foodName">Food name *</label><input id="foodName" name="foodName"
+                                required maxlength="90" placeholder="e.g. Vegetable pulao"></div>
+                        <div class="field"><label for="category">Food category *</label><select id="category"
+                                name="category" required>
+                                <option value="">Choose category</option>
+                                <option>Prepared Meals</option>
+                                <option>Bakery</option>
+                                <option>Fruits & Vegetables</option>
+                                <option>Packaged Food</option>
+                                <option>Other</option>
+                            </select></div>
+                        <div class="field span-2"><label for="description">Food description *</label><textarea
+                                id="description" name="description" required maxlength="500"
+                                placeholder="Describe the food, packaging, ingredients or allergen information."></textarea>
+                        </div>
+                        <div class="field"><label for="quantity">Available quantity *</label><input id="quantity"
+                                name="quantity" type="number" min="1" step="1" required placeholder="e.g. 20"></div>
+                        <div class="field"><label for="unit">Quantity unit *</label><select id="unit" name="unit"
+                                required>
+                                <option value="portions">Portions</option>
+                                <option value="packs">Packs</option>
+                                <option value="kg">Kilograms (kg)</option>
+                                <option value="boxes">Boxes</option>
+                                <option value="items">Items</option>
+                            </select></div>
+                        <div class="field"><label for="preparedAt">Preparation date & time *</label><input
+                                id="preparedAt" name="preparedAt" type="datetime-local" required></div>
+                        <div class="field"><label for="deadline">Collection deadline *</label><input id="deadline"
+                                name="deadline" type="datetime-local" required></div>
+                        <div class="field span-2"><label for="location">Pickup location *</label><input id="location"
+                                name="location" required maxlength="160" placeholder="Building, area, city"></div>
+                        <div class="field span-2"><label for="image">Food image URL (optional)</label><input id="image"
+                                name="image" type="url" placeholder="https://example.com/food-image.jpg"><span
+                                class="form-note">Use a direct image URL. If left blank, a sample food image will be
+                                used.</span></div>
+                        <div class="span-2"><button class="btn btn-primary" type="submit">Publish food listing
+                                →</button>
+                            <p class="form-note mt-24">Only list food that has been handled and stored safely. Include
+                                relevant allergen information in the description.</p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">↗</span>SharePlate</a>
+                    <p style="max-width:280px;margin-top:16px">Good food deserves a second chance. Together, we can make
+                        surplus food a shared resource.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <div class="footer-links"><a href="explore.html">Available food</a><a href="donate.html">Donate
+                            surplus</a><a href="dashboard.html">Community dashboard</a></div>
+                </div>
+                <div>
+                    <h4>SharePlate</h4>
+                    <div class="footer-links"><a href="about.html">Our mission</a><a href="about.html#how">How it
+                            works</a><a href="about.html#impact">Our impact</a></div>
+                </div>
+                <div>
+                    <h4>Get in touch</h4>
+                    <div class="footer-links"><a
+                            href="mailto:hello@shareplate.demo">hello@shareplate.demo</a><span>Community-first ·
+                            Bengaluru</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 SharePlate. Demo project for learning and community
+                    impact.</span><span>Made to share more, waste less 🌱</span></div>
+        </div>
+    </footer>
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/donation.js"></script>
+</body>
+
+</html>

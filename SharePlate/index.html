@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SharePlate connects surplus food with people and communities.">
+    <title>Good Food Deserves a Second Chance | SharePlate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap"><a class="brand" href="index.html"><span
+                    class="brand-mark">↗</span>SharePlate</a>
+            <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a
+                    href="explore.html">Explore Food</a><a href="donate.html">Donate Food</a><a href="about.html">About
+                    Us</a><a href="dashboard.html">Dashboard</a></nav>
+            <div class="nav-actions"><a class="btn btn-primary btn-sm" href="donate.html">＋ Donate food</a><button
+                    class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy"><span class="eyebrow">A little sharing goes a long way</span>
+                    <h1>Good Food Deserves a <span style="color:var(--green)">Second Chance.</span></h1>
+                    <p>Connect surplus food with people who need it. Reduce waste, share goodness and make every meal
+                        count.</p>
+                    <div class="hero-actions"><a class="btn btn-primary" href="explore.html">Explore available food
+                            <span>→</span></a><a class="btn btn-outline" href="donate.html">Donate surplus food</a>
+                    </div>
+                    <div class="hero-note">
+                        <div class="avatar-stack"><span>🥗</span><span>🍞</span><span>🍎</span></div><span>Small acts.
+                            Shared impact. Stronger communities.</span>
+                    </div>
+                </div>
+                <div class="hero-visual"><img class="hero-photo"
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1200"
+                        alt="A colourful freshly prepared meal">
+                    <div class="floating-card float-top"><span class="float-icon">🌱</span>
+                        <div><strong>Less waste</strong><small>More possibilities</small></div>
+                    </div>
+                    <div class="floating-card float-bottom"><span class="float-icon">🤝</span>
+                        <div><strong>Food connects us</strong><small>One plate at a time</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stats-band">
+            <div class="container stats-grid">
+                <div class="stat"><strong id="statMeals">0</strong><span>Meals rescued*</span></div>
+                <div class="stat"><strong id="statDonors">0</strong><span>Food donors</span></div>
+                <div class="stat"><strong id="statReservations">0</strong><span>Reservations</span></div>
+                <div class="stat"><strong id="statListings">0</strong><span>Food listings</span></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">Simple by design</span>
+                    <h2>Good food finds its way.</h2>
+                    <p>Three simple steps bring surplus food and hungry communities closer together.</p>
+                </div>
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <div class="step-number">01</div>
+                        <h3>List surplus food</h3>
+                        <p>Restaurants, hostels, cafés and individuals share details about safe, surplus food available
+                            for collection.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">02</div>
+                        <h3>Discover available food</h3>
+                        <p>Community members browse nearby listings, check quantities and find a collection time that
+                            works.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">03</div>
+                        <h3>Reserve and collect</h3>
+                        <p>Reserve the amount you need, then coordinate collection directly with the donor.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section" style="padding-top:10px">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">Freshly shared</span>
+                    <h2>Featured food listings</h2>
+                    <p>Take a look at some of the food currently waiting for a new table.</p>
+                </div>
+                <div class="food-grid" id="featuredFoods"></div>
+                <div class="text-center mt-24"><a class="btn btn-outline" href="explore.html">Explore all listings →</a>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="impact">
+            <div class="container">
+                <div class="impact">
+                    <div><span class="eyebrow">The impact of sharing</span>
+                        <h2>Less food wasted. More good done.</h2>
+                        <p>Good food can be left over for many reasons: a change in plans, an event ending, or a kitchen
+                            preparing a little extra. SharePlate helps make sure that surplus has another destination.
+                        </p>
+                        <div class="impact-list">
+                            <div><span class="check">✓</span> Keeps edible surplus in the community</div>
+                            <div><span class="check">✓</span> Makes local food sharing easier</div>
+                            <div><span class="check">✓</span> Encourages mindful consumption</div>
+                        </div><a class="btn btn-primary" href="about.html">Our mission</a>
+                    </div><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1000"
+                        alt="Fresh produce being shared at a community food table">
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">Community voices</span>
+                    <h2>Sharing feels good.</h2>
+                    <p>Sample testimonials that show the kind of community SharePlate hopes to build.</p>
+                </div>
+                <div class="testimonial-grid">
+                    <article class="testimonial">
+                        <p>“We often have extra meals after service. Having a simple way to list them makes sharing feel
+                            possible.”</p>
+                        <div class="person"><span class="person-avatar">RK</span>
+                            <div><strong>Riya K.</strong><small>Community café owner</small></div>
+                        </div>
+                    </article>
+                    <article class="testimonial">
+                        <p>“I like being able to see what is available and reserve only what our group can collect.”</p>
+                        <div class="person"><span class="person-avatar">AM</span>
+                            <div><strong>Arun M.</strong><small>Community volunteer</small></div>
+                        </div>
+                    </article>
+                    <article class="testimonial">
+                        <p>“It is a thoughtful idea. A little coordination can turn surplus into something useful.”</p>
+                        <div class="person"><span class="person-avatar">SP</span>
+                            <div><strong>Sana P.</strong><small>Student volunteer</small></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="container">
+            <div class="cta-strip">
+                <div>
+                    <h2>Have food to share?</h2>
+                    <p>Give good food another chance to make someone's day.</p>
+                </div><a class="btn btn-light" href="donate.html">List surplus food →</a>
+            </div>
+        </section>
+    </main>
+    <script>document.addEventListener("DOMContentLoaded", () => {const foods = getFoods(), res = getReservations(); document.getElementById("featuredFoods").innerHTML = foods.filter(f => f.quantity > 0).slice(0, 3).map(foodCard).join(""); document.getElementById("statMeals").textContent = res.reduce((s, r) => s + r.quantity, 0).toLocaleString("en-IN"); document.getElementById("statDonors").textContent = new Set(foods.map(f => f.donor)).size; document.getElementById("statReservations").textContent = res.length; document.getElementById("statListings").textContent = foods.length;});</script>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">↗</span>SharePlate</a>
+                    <p style="max-width:280px;margin-top:16px">Good food deserves a second chance. Together, we can make
+                        surplus food a shared resource.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <div class="footer-links"><a href="explore.html">Available food</a><a href="donate.html">Donate
+                            surplus</a><a href="dashboard.html">Community dashboard</a></div>
+                </div>
+                <div>
+                    <h4>SharePlate</h4>
+                    <div class="footer-links"><a href="about.html">Our mission</a><a href="about.html#how">How it
+                            works</a><a href="about.html#impact">Our impact</a></div>
+                </div>
+                <div>
+                    <h4>Get in touch</h4>
+                    <div class="footer-links"><a
+                            href="mailto:hello@shareplate.demo">hello@shareplate.demo</a><span>Community-first ·
+                            Bengaluru</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 SharePlate. Demo project for learning and community
+                    impact.</span><span>Made to share more, waste less 🌱</span></div>
+        </div>
+    </footer>
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
